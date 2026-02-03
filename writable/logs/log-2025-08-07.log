@@ -1,0 +1,30 @@
+CRITICAL - 2025-08-07 04:26:42 --> ErrorException: Undefined variable $category
+[Method: GET, Route: /]
+in APPPATH\Views\gallery_dash.php on line 39.
+ 1 APPPATH\Views\gallery_dash.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'F:\\xampp\\htdocs\\gallery_app\\app\\Views\\gallery_dash.php', 39)
+ 2 SYSTEMPATH\View\View.php(224): include('F:\\xampp\\htdocs\\gallery_app\\app\\Views\\gallery_dash.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():221}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('gallery_dash', [], true)
+ 5 APPPATH\Controllers\Image_controller.php(11): view('gallery_dash')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Image_controller->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Image_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('F:\\xampp\\htdocs\\gallery_app\\public\\index.php')
+CRITICAL - 2025-08-07 04:27:17 --> ErrorException: Undefined variable $category
+[Method: GET, Route: /]
+in APPPATH\Views\gallery_dash.php on line 39.
+ 1 APPPATH\Views\gallery_dash.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'F:\\xampp\\htdocs\\gallery_app\\app\\Views\\gallery_dash.php', 39)
+ 2 SYSTEMPATH\View\View.php(224): include('F:\\xampp\\htdocs\\gallery_app\\app\\Views\\gallery_dash.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():221}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('gallery_dash', [], true)
+ 5 APPPATH\Controllers\Image_controller.php(11): view('gallery_dash')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Image_controller->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Image_controller))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('F:\\xampp\\htdocs\\gallery_app\\public\\index.php')
